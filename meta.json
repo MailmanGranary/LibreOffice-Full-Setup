@@ -1,0 +1,26 @@
+{
+  "repo": "libreoffice-full-setup",
+  "product": "LibreOffice Full",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "20-tier-1-1-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "libreoffice",
+    "libreoffice-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "office-suite",
+    "document-workflow",
+    "productivity"
+  ],
+  "site": "mylunora.art",
+  "product_title": "LibreOffice Full Windows Setup",
+  "preview_image": "banner.png",
+  "product_key": "libreoffice"
+}
